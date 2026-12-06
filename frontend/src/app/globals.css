@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --neu-bg: #EFEFF6;
+  --neu-card: #EFEFF6;
+  --neu-light: #FFFFFF;
+  --neu-dark: #D2D0E3;
+  --neu-text: #1E1E2D;
+  --neu-muted: #76758C;
+  --neu-purple: #7C3AED;
+}
+
+body {
+  background-color: var(--neu-bg);
+  color: var(--neu-text);
+  overflow-x: hidden;
+}
+
+.neu-card {
+  background: var(--neu-card);
+  box-shadow: 7px 7px 15px var(--neu-dark), -7px -7px 15px var(--neu-light);
+}
+
+.neu-tile {
+  background: var(--neu-card);
+  box-shadow: 5px 5px 10px var(--neu-dark), -5px -5px 10px var(--neu-light);
+}
+
+.neu-inset {
+  background: var(--neu-card);
+  box-shadow: inset 4px 4px 8px var(--neu-dark), inset -4px -4px 8px var(--neu-light);
+}
+
+.neu-btn {
+  background: var(--neu-card);
+  box-shadow: 5px 5px 10px var(--neu-dark), -5px -5px 10px var(--neu-light);
+  transition: all 0.18s ease;
+}
+
+.neu-btn:hover {
+  transform: translateY(-1px);
+}
+
+.neu-btn:active {
+  transform: translateY(0);
+  box-shadow: inset 3px 3px 7px var(--neu-dark), inset -3px -3px 7px var(--neu-light);
+}
+
+.neu-btn-purple {
+  background: linear-gradient(135deg, #8B5CF6 0%, #6D28D9 100%);
+  box-shadow: 5px 5px 12px rgba(109, 40, 217, 0.32), -4px -4px 10px var(--neu-light);
+  transition: all 0.18s ease;
+}
+
+.neu-btn-purple:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.neu-btn-purple:active {
+  transform: translateY(0);
+  box-shadow: inset 3px 3px 6px rgba(46, 16, 101, 0.45);
+}
+
+/* Bottom Navigation Bar Mobile */
+.neu-bottom-nav {
+  background: rgba(239, 239, 246, 0.94);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 -6px 20px rgba(210, 208, 227, 0.75);
+}
