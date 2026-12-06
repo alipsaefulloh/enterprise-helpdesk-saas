@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Enterprise B2B Helpdesk & Incident Ticketing SaaS
 
 A full-stack, multi-tenant **B2B Helpdesk & Incident Ticketing SaaS** engineered with **Clean Architecture**, hybrid relational-document data modeling (**PostgreSQL UUID + JSONB**), high-speed **Redis In-Memory Caching**, an **Asynchronous Background Queue Worker**, and a mobile-first **Neumorphic UI**.
@@ -130,4 +129,3 @@ Open `http://localhost:3000` in your browser.
 ## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
-EOF
